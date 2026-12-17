@@ -46,6 +46,7 @@ bio = "computer programmer; interested in virtualization and the hardware/softwa
 avatar = "img/avatar.webp"
 links = [
   { name = "GitHub", icon = "github", url = "https://github.com/pooladkhay" },
+  { name = "Mastodon", icon = "mastodon", url = "https://discuss.systems/@mjp", rel_me = true },
   { name = "Email", icon = "email", url = "mailto:mj@pooladkhay.com" },
 ]
 blog_section_path = "/posts"
